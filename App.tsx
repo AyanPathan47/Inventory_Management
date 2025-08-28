@@ -1,28 +1,30 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
+import { NavigationContainer } from '@react-navigation/native';
+import { createStackNavigator } from '@react-navigation/stack';
+import HomePage from './components/HomePage';
+import AddProduct from './components/AddProduct';
+import EditProduct from './components/EditProduct';
+import LoginPage from './components/LoginPage';
+import { useStore } from './components/Store';
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+const Stack = createStackNavigator();
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
+  const isLoggedIn = useStore((state) => state.isLoggedIn);
   return (
-    <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
-    </View>
+    <NavigationContainer>
+      <Stack.Navigator
+        initialRouteName={isLoggedIn ? 'home' : 'login'}
+        screenOptions={{
+          headerShown: false
+        }}
+      >
+        <Stack.Screen name='login' component={LoginPage} />
+        <Stack.Screen name='home' component={HomePage} />
+        <Stack.Screen name='addProduct' component={AddProduct} />
+        <Stack.Screen name='editProduct' component={EditProduct} />
+      </Stack.Navigator>
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
 
 export default App;
