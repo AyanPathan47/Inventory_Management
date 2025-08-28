@@ -27,7 +27,6 @@ Whether you’re a small business owner, warehouse manager, or developer looking
 
 **Latest APK:**  
 [Download the Android APK here](https://drive.google.com/uc?export=download&id=1Is5DtllscksYx6uyEyJMxBKd2IlK473J)  
-
 ---
 
 ## 🛠️ Tech Stack
