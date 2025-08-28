@@ -26,8 +26,7 @@ Whether you’re a small business owner, warehouse manager, or developer looking
 ## 📱 Download
 
 **Latest APK:**  
-[Download the Android APK here](#)  
-*Push your APK file to this section for easy access by testers and HR.*
+[Download the Android APK here](https://drive.google.com/uc?export=download&id=1Is5DtllscksYx6uyEyJMxBKd2IlK473J)  
 
 ---
 
@@ -48,15 +47,13 @@ Whether you’re a small business owner, warehouse manager, or developer looking
 
 ## 🤝 Contributing
 
-We welcome contributions from developers, designers, and testers!  
+I welcome contributions from developers, designers, and testers!  
 - Fork the repo
 - Create your feature branch (`git checkout -b feature/AmazingFeature`)
 - Commit your changes
 - Open a pull request
 
 ---
-
-## 👔 For HR & Recruiters
 
 This project demonstrates:
 - Modern mobile development skills
@@ -69,14 +66,8 @@ Feel free to reach out for more details or a demo!
 
 ---
 
-## 📄 License
-
-This project is open source under the MIT License.
-
----
-
 ## 📬 Contact
 
-For questions, feedback, or collaboration opportunities, please open an issue or contact the maintainer.
+For questions, feedback, or collaboration opportunities, please open an issue or contact.
 
 ---
